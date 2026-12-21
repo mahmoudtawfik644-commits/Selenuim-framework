@@ -37,7 +37,7 @@ public void finish(){
         super(driver);
     }
     public void urlc(){
-    assrurl("https://www.saucedemo.com/v1/checkout-complete.html");
+    assrurl("https://www.saucedemo.com/checkout-complete.html");
     }
     public void check_msg(){
     assrmsg(msgg,"THANK YOU FOR YOUR ORDER\n");
