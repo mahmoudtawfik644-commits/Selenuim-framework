@@ -9,7 +9,7 @@ public class test_bese {
     @BeforeMethod
     public void Open_browser() {
         driver = new ChromeDriver();
-        driver.manage().window().maximize();
+        driver.manage().window().setSize(new java.awt.Dimension(1440, 900));
         driver.getWindowHandle();
         driver.navigate().to("https://www.saucedemo.com/v1/");
     }
